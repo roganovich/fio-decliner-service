@@ -1,0 +1,10 @@
+version: '3.3'
+
+services:
+  name-declension-service:
+    build: .
+    ports:
+      - "8091:8091"
+    environment:
+      - ENV=dev
+    restart: unless-stopped
